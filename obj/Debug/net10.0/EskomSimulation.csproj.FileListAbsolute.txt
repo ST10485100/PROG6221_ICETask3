@@ -1,0 +1,15 @@
+C:\Users\lab_services_student\source\repos\EskomSystem\bin\Debug\net10.0\EskomSimulation.exe
+C:\Users\lab_services_student\source\repos\EskomSystem\bin\Debug\net10.0\EskomSimulation.deps.json
+C:\Users\lab_services_student\source\repos\EskomSystem\bin\Debug\net10.0\EskomSimulation.runtimeconfig.json
+C:\Users\lab_services_student\source\repos\EskomSystem\bin\Debug\net10.0\EskomSimulation.dll
+C:\Users\lab_services_student\source\repos\EskomSystem\bin\Debug\net10.0\EskomSimulation.pdb
+C:\Users\lab_services_student\source\repos\EskomSystem\obj\Debug\net10.0\EskomSimulation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lab_services_student\source\repos\EskomSystem\obj\Debug\net10.0\EskomSimulation.AssemblyInfoInputs.cache
+C:\Users\lab_services_student\source\repos\EskomSystem\obj\Debug\net10.0\EskomSimulation.AssemblyInfo.cs
+C:\Users\lab_services_student\source\repos\EskomSystem\obj\Debug\net10.0\EskomSimulation.csproj.CoreCompileInputs.cache
+C:\Users\lab_services_student\source\repos\EskomSystem\obj\Debug\net10.0\EskomSimulation.sourcelink.json
+C:\Users\lab_services_student\source\repos\EskomSystem\obj\Debug\net10.0\EskomSimulation.dll
+C:\Users\lab_services_student\source\repos\EskomSystem\obj\Debug\net10.0\refint\EskomSimulation.dll
+C:\Users\lab_services_student\source\repos\EskomSystem\obj\Debug\net10.0\EskomSimulation.pdb
+C:\Users\lab_services_student\source\repos\EskomSystem\obj\Debug\net10.0\EskomSimulation.genruntimeconfig.cache
+C:\Users\lab_services_student\source\repos\EskomSystem\obj\Debug\net10.0\ref\EskomSimulation.dll

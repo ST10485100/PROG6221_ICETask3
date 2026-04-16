@@ -3,8 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\lab_services_student\\source\\repos\\EskomSystem\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{46E67C5F-56BF-43E5-9A70-21D19CE24FFF}|EskomSystem.csproj|c:\\users\\lab_services_student\\source\\repos\\eskomsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{46E67C5F-56BF-43E5-9A70-21D19CE24FFF}|EskomSystem.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4F84555C-F46E-DEF4-0744-55CF06491940}|EskomSimulation.csproj|c:\\users\\lab_services_student\\source\\repos\\eskomsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F84555C-F46E-DEF4-0744-55CF06491940}|EskomSimulation.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F84555C-F46E-DEF4-0744-55CF06491940}|EskomSimulation.csproj|c:\\users\\lab_services_student\\source\\repos\\eskomsystem\\eskom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F84555C-F46E-DEF4-0744-55CF06491940}|EskomSimulation.csproj|solutionrelative:eskom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F84555C-F46E-DEF4-0744-55CF06491940}|EskomSimulation.csproj|c:\\users\\lab_services_student\\source\\repos\\eskomsystem\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F84555C-F46E-DEF4-0744-55CF06491940}|EskomSimulation.csproj|solutionrelative:client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F84555C-F46E-DEF4-0744-55CF06491940}|EskomSimulation.csproj|c:\\users\\lab_services_student\\source\\repos\\eskomsystem\\appliance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F84555C-F46E-DEF4-0744-55CF06491940}|EskomSimulation.csproj|solutionrelative:appliance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F84555C-F46E-DEF4-0744-55CF06491940}|EskomSimulation.csproj|c:\\users\\lab_services_student\\source\\repos\\eskomsystem\\meter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F84555C-F46E-DEF4-0744-55CF06491940}|EskomSimulation.csproj|solutionrelative:meter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,8 +30,60 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 4,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Meter.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\EskomSystem\\Meter.cs",
+              "RelativeDocumentMoniker": "Meter.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\EskomSystem\\Meter.cs",
+              "RelativeToolTip": "Meter.cs",
+              "ViewState": "AgIAADsAAADAmZmZmZkHwEYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T14:12:44.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Appliance.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\EskomSystem\\Appliance.cs",
+              "RelativeDocumentMoniker": "Appliance.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\EskomSystem\\Appliance.cs",
+              "RelativeToolTip": "Appliance.cs",
+              "ViewState": "AgIAAAkAAAAQAAAAAOAwwBgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T14:10:30.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Client.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\EskomSystem\\Client.cs",
+              "RelativeDocumentMoniker": "Client.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\EskomSystem\\Client.cs",
+              "RelativeToolTip": "Client.cs",
+              "ViewState": "AgIAAAMAAABAamZmZmbqvyEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T14:08:17.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Eskom.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\EskomSystem\\Eskom.cs",
+              "RelativeDocumentMoniker": "Eskom.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\EskomSystem\\Eskom.cs",
+              "RelativeToolTip": "Eskom.cs",
+              "ViewState": "AgIAAAkAAABAzczMzIwrwBUAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T14:01:39.308Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -24,7 +92,7 @@
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\EskomSystem\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAcAAAAAmJmZmZktwGEAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-16T13:43:56.283Z",
               "EditorCaption": ""
